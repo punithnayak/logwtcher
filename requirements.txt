@@ -1,0 +1,10 @@
+# No external dependencies required!
+# This script uses only Python standard library modules:
+# - urllib.request (HTTP requests)
+# - xml.etree.ElementTree (XML parsing)
+# - json (cache storage)
+# - argparse (CLI arguments)
+# - datetime (timestamps)
+# - pathlib (file operations)
+
+# Python 3.7+ required
